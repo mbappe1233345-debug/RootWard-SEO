@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rootward-seo.pages.dev/sitemap-index.xml

@@ -1,0 +1,68 @@
+---
+import '../styles/global.css';
+interface Props {
+  title: string;
+  description: string;
+  jsonLd?: object[];
+  current?: string;
+}
+const { title, description, jsonLd = [], current } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const STORE = 'https://payhip.com/Rootward';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rootward" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#2f5d3f" />
+    {jsonLd.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/" aria-label="Rootward home">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e6f0e8"/><path d="M16 26V14" stroke="#2f5d3f" stroke-width="2.4" stroke-linecap="round"/><path d="M16 15c-5 0-8-3-8-8 5 0 8 3 8 8z" fill="#3d7350"/><path d="M16 18c5 0 8-3 8-8-5 0-8 3-8 8z" fill="#6a9a76"/><path d="M11 26h10" stroke="#2f5d3f" stroke-width="2.4" stroke-linecap="round"/></svg>
+          Rootward
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="/daycare/" aria-current={current === 'daycare' ? 'page' : undefined}>Daycare policies</a>
+          <a href="/cleaning/" aria-current={current === 'cleaning' ? 'page' : undefined}>Cleaning business</a>
+          <a href={STORE} rel="noopener">Store</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap cols">
+        <div>
+          <h2>Rootward</h2>
+          <p>Practical policies, contracts and client messages for home daycares and cleaning businesses.</p>
+          <p><a href={STORE} rel="noopener">Visit the Rootward store</a></p>
+        </div>
+        <div>
+          <h2>Topics</h2>
+          <ul>
+            <li><a href="/daycare/">Daycare contracts and policies</a></li>
+            <li><a href="/cleaning/">Getting cleaning clients</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

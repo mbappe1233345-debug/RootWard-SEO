@@ -1,0 +1,99 @@
+---
+import Base from './Base.astro';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import { topics } from '../lib/topics';
+
+interface Props { entry: CollectionEntry<'guides'> }
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const all = await getCollection('guides');
+const bySlug = new Map(all.map((g) => [g.id, g]));
+const related = d.related.map((slug) => {
+  const g = bySlug.get(slug);
+  if (!g) throw new Error(entry.id + ': related page "' + slug + '" not found');
+  return g;
+});
+const topic = topics[d.topic];
+const path = '/' + d.topic + '/' + entry.id + '/';
+const url = new URL(path, Astro.site).href;
+const updated = d.updated.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: d.title,
+    description: d.description,
+    dateModified: d.updated.toISOString().slice(0, 10),
+    mainEntityOfPage: url,
+    author: { '@type': 'Organization', name: 'Rootward', url: 'https://payhip.com/Rootward' },
+    publisher: { '@type': 'Organization', name: 'Rootward', url: 'https://payhip.com/Rootward' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: topic.name, item: new URL('/' + topic.slug + '/', Astro.site).href },
+      { '@type': 'ListItem', position: 3, name: d.title, item: url },
+    ],
+  },
+];
+---
+<Base title={d.seoTitle} description={d.description} jsonLd={jsonLd} current={d.topic}>
+  <div class="article">
+    <div class="article-head">
+      <p class="crumbs"><a href="/">Home</a> › <a href={'/' + topic.slug + '/'}>{topic.name}</a></p>
+      <h1>{d.title}</h1>
+      <p class="meta">Updated {updated} · By Rootward</p>
+    </div>
+
+    <div class="answer">
+      <span class="label">Short answer</span>
+      <p>{d.answer}</p>
+    </div>
+
+    <Content />
+
+    <aside class="product" aria-label="Related Rootward product">
+      <h2>{d.product.name}</h2>
+      <p>{d.product.blurb}</p>
+      <a class="btn" href={d.product.url} rel="noopener">{d.product.cta}</a>
+    </aside>
+
+    <section class="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Frequently asked questions</h2>
+      {d.faq.map((f) => (
+        <details open>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </section>
+
+    <section class="related" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related guides</h2>
+      <ul>
+        {related.map((g) => (
+          <li><a href={'/' + g.data.topic + '/' + g.id + '/'}>{g.data.title}</a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="sources" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Sources</h2>
+      <ol>
+        {d.sources.map((s) => (
+          <li><a href={s.url} rel="noopener">{s.title}</a>{s.note ? ' — ' + s.note : ''}</li>
+        ))}
+      </ol>
+      <p class="disclaimer">This guide is general information for small business owners and parents, not legal advice. Licensing rules differ by state, so check your own state or territory's child care regulations or ask your licensor before relying on any clause.</p>
+    </section>
+  </div>
+</Base>

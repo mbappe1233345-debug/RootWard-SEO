@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import { topics, type TopicKey } from '../lib/topics';
+interface Props { topic: TopicKey; showLead?: boolean }
+const { topic, showLead = true } = Astro.props;
+const t = topics[topic];
+const guides = (await getCollection('guides', (g) => g.data.topic === topic)).sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+<section class="topic" id={topic}>
+  <h2><a href={'/' + t.slug + '/'} style="text-decoration:none">{t.name}</a></h2>
+  {showLead && <p class="lead">{t.lead}</p>}
+  <ul class="cards">
+    {guides.map((g) => (
+      <li class="card">
+        <h3><a href={'/' + g.data.topic + '/' + g.id + '/'}>{g.data.title}</a></h3>
+        <p>{g.data.description}</p>
+      </li>
+    ))}
+  </ul>
+</section>

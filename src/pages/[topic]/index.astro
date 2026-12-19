@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import TopicList from '../../components/TopicList.astro';
+import { topics, type TopicKey } from '../../lib/topics';
+
+export function getStaticPaths() {
+  return (Object.keys(topics) as TopicKey[]).map((topic) => ({ params: { topic } }));
+}
+const topic = Astro.params.topic as TopicKey;
+const t = topics[topic];
+---
+<Base title={t.title} description={t.description} current={topic}>
+  <div class="wrap">
+    <p class="crumbs" style="margin-top:1.4rem"><a href="/">Home</a> › {t.name}</p>
+    <h1 style="color:var(--green-900);margin:.2rem 0 .4rem">{t.name}</h1>
+    <TopicList topic={topic} />
+  </div>
+</Base>
