@@ -78,6 +78,8 @@ Most disagreements come down to money and time. These three clauses deserve the 
 
 > Either party may end this agreement by giving [number] days' written notice. The Parent is responsible for fees through the end of the notice period, whether or not the child attends.
 
+If you ever need to use this clause, our guide to writing a [daycare termination letter](/daycare/daycare-termination-letter-from-provider/) shows what to include. Illness rules are usually kept in the handbook; see our [daycare fever policy](/daycare/daycare-fever-policy/) for an example.
+
 ## What your state may require on top of the contract
 
 Licensing rules can require written policies that go beyond the contract itself. Minnesota's family day care rule 9502.0405 lists written information the provider must have available for discussion with parents, including:

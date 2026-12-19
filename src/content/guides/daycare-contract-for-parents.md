@@ -100,6 +100,8 @@ Ask for an explanation first. If the answer matters to you, ask for it to be add
 
 Sign only when the written contract matches what you agreed. Keep your own signed copy.
 
+It is also worth asking how the provider handles sick children, late pickup fees and rate increases. Our guides to a [daycare fever policy](/daycare/daycare-fever-policy/) and a [daycare rate increase letter](/daycare/daycare-rate-increase-letter/) explain what those usually say.
+
 ## Know your rights as a parent
 
 Your rights depend on where you live. In California, for example, family child care regulation 102419 says parents or authorized representatives have rights that include entering and inspecting the home, filing a complaint with the local licensing office, and reviewing licensing visit reports. The same regulation requires the provider, at the time a child is accepted into care, to give parents a copy of the Family Child Care Home Notification of Parents' Rights (LIC 995A), the Caregiver Background Check Process (LIC 995E) and Family Child Care Consumer Awareness Information (LIC 9212).

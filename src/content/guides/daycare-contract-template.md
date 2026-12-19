@@ -118,3 +118,5 @@ If you work in another state, look up your own licensing rules or ask your licen
 - **Forgetting closures.** Say which days you close and whether parents pay for them.
 - **Verbal changes.** Write down any change and have both sides sign it.
 - **Not giving parents a copy.** Each side should keep a signed copy.
+
+For more detail on individual clauses, see our guides to a [late pickup fee policy](/daycare/late-pickup-fee-policy/), a [late payment policy](/daycare/late-payment-policy/) and a [daycare termination letter from the provider](/daycare/daycare-termination-letter-from-provider/).
