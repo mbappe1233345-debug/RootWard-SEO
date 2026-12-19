@@ -84,3 +84,5 @@ Regular clients know your work well and are good people to ask for introductions
 ## 6. Fill your calendar by area
 
 Grouping regular clients by neighbourhood cuts travel time. If you use a Google Business Profile, remember Google lets service-area businesses set up to 20 service areas, so keep your listed areas focused on where you actually work.
+
+Once clients are on a regular schedule, agree your policies in writing too: our [cleaning service cancellation policy](/cleaning/cleaning-service-cancellation-policy/), [rescheduling policy](/cleaning/cleaning-rescheduling-policy/) and [keys and access policy](/cleaning/cleaning-keys-and-access-policy/) have sample wording.

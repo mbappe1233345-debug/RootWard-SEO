@@ -84,3 +84,5 @@ Once your profile is ready, set up a Google Business Profile so nearby people ca
 People who were happy with your work are your best route to clients who don't know you.
 
 > Hi [Name], I'm glad you were happy with the clean! I'm building up my client list, so if you know anyone who needs a cleaner, I'd be grateful if you passed on my details. Thank you, [Your name]
+
+A clear [satisfaction guarantee or reclean policy](/cleaning/cleaning-satisfaction-guarantee-reclean-policy/) can also reassure a client who has never booked you before.

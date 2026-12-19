@@ -9,11 +9,11 @@ export const topics = {
   },
   cleaning: {
     slug: 'cleaning',
-    name: 'Getting cleaning clients',
+    name: 'Cleaning clients and policies',
     short: 'Cleaning business',
     title: 'How to Get Cleaning Clients: Guides for Cleaning Businesses | Rootward',
-    description: 'Step-by-step guides for cleaning business owners on finding clients, winning the first ones with no experience, and turning one-off cleans into regular work.',
-    lead: 'Practical ways to find, win and keep cleaning clients, with messages you can send today.',
+    description: 'Practical guides for cleaning business owners: finding clients, winning the first ones with no experience, turning one-off cleans into regular work, and client policies and messages.',
+    lead: 'Practical ways to find, win and keep cleaning clients, plus client policies and messages for cancellations, access, payments and reviews, with wording you can copy.',
   },
 } as const;
 export type TopicKey = keyof typeof topics;

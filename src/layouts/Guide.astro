@@ -113,7 +113,9 @@ const jsonLd = [
           <li><a href={s.url} rel="noopener">{s.title}</a>{s.note ? ' — ' + s.note : ''}</li>
         ))}
       </ol>
-      <p class="disclaimer">This guide is general information for small business owners and parents, not legal advice. Licensing rules differ by state, so check your own state or territory's child care regulations or ask your licensor before relying on any clause.</p>
+      <p class="disclaimer">{d.topic === 'cleaning'
+      ? "This guide is general information for cleaning business owners, not legal advice. Rules on contracts, fees, cancellations and consumer protection differ by state and country, so check the rules that apply where you work before relying on any clause."
+      : "This guide is general information for home daycare providers and parents, not legal advice. Licensing rules differ by state, so check your own state or territory's child care regulations or ask your licensor before relying on any clause."}</p>
     </section>
   </div>
 </Base>

@@ -90,3 +90,5 @@ After a good clean, ask for a review or a referral. Google allows businesses to 
 ## Keep track of what works
 
 Write down where each enquiry came from: a friend, Google, a group, a partner business. After a few weeks you will see which channels bring real bookings, and you can spend more time on those.
+
+For more wording on asking for reviews, including reminders and replies, see our [cleaning review request message](/cleaning/cleaning-review-request-message/) guide. When you send a quote, a clear list of [what is included in a house clean](/cleaning/what-is-included-in-a-house-clean/) helps clients compare and book.
