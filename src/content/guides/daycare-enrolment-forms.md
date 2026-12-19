@@ -114,3 +114,5 @@ Child Care Aware of America's family handbook outline also lists parent forms su
 Keep each child's forms together, update them when parents report changes, and store them securely. Children's records contain private family information, so share them only with people who need them or when the rules require it.
 
 Incident notes, such as those described in our guide to a [biting incident letter to parents](/daycare/biting-incident-letter-to-parents/), can be kept with the child's file too.
+
+Once the paperwork is done, a [welcome message for new families](/daycare/daycare-welcome-message-for-new-families/) a few days before the first day helps parents prepare.

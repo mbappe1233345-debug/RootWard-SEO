@@ -87,3 +87,5 @@ Fees belong in the paperwork parents receive. Childcare.gov, the U.S. government
 - **Apply it to everyone.** Waiving the fee for some families and not others leads to resentment.
 - **Keep a log.** Record the date, the pickup time and any reason given.
 - **Link it to payment rules.** If late fees are added to invoices, make sure your [late payment policy](/daycare/late-payment-policy/) says how they are collected.
+
+For the wording of reminders to a parent who keeps arriving late, see [what to text a parent who is always late](/daycare/what-to-text-a-parent-who-is-always-late/).

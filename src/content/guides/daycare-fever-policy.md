@@ -81,3 +81,4 @@ Keep the tone calm and factual. Describe what you saw, say which rule applies, a
 - **Write down what you observed.** Note the time, the temperature reading and the symptoms. This helps if a parent questions the decision later.
 - **Be consistent.** Apply the same rule to every child, including your own if they are in care with you.
 - **Keep other illness rules together.** Fever often comes with other conditions, so link this policy to your rules for [hand, foot and mouth](/daycare/hand-foot-and-mouth-exclusion-policy/) and [pink eye](/daycare/daycare-pink-eye-policy/).
+- **Other illnesses.** See also our [stomach bug exclusion policy](/daycare/stomach-bug-daycare-exclusion-policy/), [chickenpox policy](/daycare/daycare-chickenpox-policy/) and [respiratory illness policy](/daycare/daycare-respiratory-illness-policy/).
