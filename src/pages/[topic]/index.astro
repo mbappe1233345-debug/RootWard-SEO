@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const topic = Astro.params.topic as TopicKey;
 const t = topics[topic];
 ---
-<Base title={t.title} description={t.description} current={topic}>
+<Base title={t.title} description={t.description} current={topic} ogImage={topic === 'cleaning' ? '/og-cleaning.png' : '/og-daycare.png'} ogImageAlt={t.name + ' — Rootward guides'}>
   <div class="wrap">
     <p class="crumbs" style="margin-top:1.4rem"><a href="/">Home</a> › {t.name}</p>
     <h1 style="color:var(--green-900);margin:.2rem 0 .4rem">{t.name}</h1>

@@ -17,7 +17,15 @@ const related = d.related.map((slug) => {
 const topic = topics[d.topic];
 const path = '/' + d.topic + '/' + entry.id + '/';
 const url = new URL(path, Astro.site).href;
+const ogImage = d.topic === 'cleaning' ? '/og-cleaning.png' : '/og-daycare.png';
+const ogImageUrl = new URL(ogImage, Astro.site).href;
 const updated = d.updated.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const articleMeta = {
+  modifiedTime: d.updated.toISOString(),
+  section: topic.name,
+  author: 'Rootward',
+  seeAlso: related.slice(0, 6).map((g) => new URL('/' + g.data.topic + '/' + g.id + '/', Astro.site).href),
+};
 
 const freebie = d.topic === 'cleaning'
   ? {
@@ -39,6 +47,7 @@ const jsonLd = [
     '@type': 'Article',
     headline: d.title,
     description: d.description,
+    image: ogImageUrl,
     dateModified: d.updated.toISOString().slice(0, 10),
     mainEntityOfPage: url,
     author: { '@type': 'Organization', name: 'Rootward', url: 'https://payhip.com/Rootward' },
@@ -60,7 +69,16 @@ const jsonLd = [
   },
 ];
 ---
-<Base title={d.seoTitle} description={d.description} jsonLd={jsonLd} current={d.topic}>
+<Base
+  title={d.seoTitle}
+  description={d.description}
+  jsonLd={jsonLd}
+  current={d.topic}
+  ogType="article"
+  ogImage={ogImage}
+  ogImageAlt={d.title + ' — Rootward guide'}
+  articleMeta={articleMeta}
+>
   <div class="article">
     <div class="article-head">
       <p class="crumbs"><a href="/">Home</a> › <a href={'/' + topic.slug + '/'}>{topic.name}</a></p>
