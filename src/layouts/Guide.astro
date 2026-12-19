@@ -19,6 +19,20 @@ const path = '/' + d.topic + '/' + entry.id + '/';
 const url = new URL(path, Astro.site).href;
 const updated = d.updated.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+const freebie = d.topic === 'cleaning'
+  ? {
+      name: 'Not ready for the full kit? Start with the free guide',
+      blurb: 'Download Free Guide: 10 Ways to Get First Customers ($0 on Payhip) — practical ways to land your first local clients without paid ads.',
+      url: 'https://payhip.com/b/S98zc',
+      cta: 'Get the free guide ($0)',
+    }
+  : {
+      name: 'Not ready for the full kit? Start with the free audit',
+      blurb: 'Download the Free 40-Point Business Growth Audit ($0 on Payhip) — a plain-English checklist for tightening up policies, onboarding and steady enquiries.',
+      url: 'https://payhip.com/b/Ma2qx',
+      cta: 'Get the free audit ($0)',
+    };
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -65,6 +79,12 @@ const jsonLd = [
       <h2>{d.product.name}</h2>
       <p>{d.product.blurb}</p>
       <a class="btn" href={d.product.url} rel="noopener">{d.product.cta}</a>
+    </aside>
+
+    <aside class="freebie" aria-label="Free Rootward resource">
+      <h2>{freebie.name}</h2>
+      <p>{freebie.blurb}</p>
+      <a class="btn-secondary" href={freebie.url} rel="noopener">{freebie.cta}</a>
     </aside>
 
     <section class="faq" aria-labelledby="faq-heading">

@@ -86,6 +86,12 @@ section.topic .lead { color: var(--muted); margin: 0 0 1.1rem; max-width: 44rem;
 .product p { margin: 0 0 .8rem; }
 .btn { display: inline-block; background: var(--green-700); color: #fff !important; text-decoration: none; padding: .6rem 1rem; border-radius: 8px; font-weight: 650; }
 .btn:hover { background: var(--green-900); }
+.freebie { background: #fff; border: 1px solid #c6dacb; border-left: 4px solid var(--green-600); border-radius: var(--radius); padding: 1rem 1.25rem; margin: -1.1rem 0 2.2rem; }
+.freebie h2 { margin: 0 0 .35rem; font-size: 1.05rem; color: var(--green-900); }
+.freebie p { margin: 0 0 .75rem; font-size: .97rem; color: var(--muted); }
+.btn-secondary { display: inline-block; background: var(--green-100); color: var(--green-900) !important; border: 1px solid #b5ceb9; text-decoration: none; padding: .5rem .9rem; border-radius: 8px; font-weight: 650; font-size: .95rem; }
+.btn-secondary:hover { background: #d6e8da; }
+
 
 .faq details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .7rem 1rem; margin: .6rem 0; }
 .faq summary { cursor: pointer; font-weight: 650; }
