@@ -13,7 +13,7 @@ product:
   cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
   - late-payment-policy
-  - daycare-contract-template
+  - what-to-text-a-parent-who-is-always-late
   - daycare-termination-letter-from-provider
 faq:
   - q: "How much should a daycare late pickup fee be?"

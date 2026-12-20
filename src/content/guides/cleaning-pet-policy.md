@@ -13,7 +13,7 @@ product:
   cta: "Get 46 texts and emails for client messages"
 related:
   - cleaning-keys-and-access-policy
-  - what-is-included-in-a-house-clean
+  - cleaning-supplies-and-products-policy
   - cleaning-damage-breakage-policy
 faq:
   - q: "Should I ask clients about pets before booking a clean?"

@@ -13,7 +13,7 @@ product:
   cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
   - daycare-emergency-closure-notice
-  - daycare-contract-template
+  - daycare-closing-letter-to-parents
   - what-should-be-in-a-daycare-contract
 faq:
   - q: "How far in advance should I tell parents about holiday closures?"

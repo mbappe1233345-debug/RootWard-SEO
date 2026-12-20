@@ -12,7 +12,7 @@ product:
   blurb: "If you would rather edit a finished handbook than write one from scratch, the Home Daycare Policy & Parent Scripts Kit includes an editable parent handbook and contract, plus 42 parent messages, for Word or Google Docs."
   cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
-  - daycare-contract-template
+  - daycare-immunization-records
   - what-should-be-in-a-daycare-contract
   - daycare-enrolment-forms
 faq:

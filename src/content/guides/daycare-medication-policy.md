@@ -14,7 +14,7 @@ product:
 related:
   - daycare-fever-policy
   - sick-child-pickup-message
-  - daycare-enrolment-forms
+  - daycare-allergy-policy
 faq:
   - q: "Do I need written permission to give a child medicine?"
     a: "Get it in writing. Minnesota's family day care rule, for example, requires the provider to obtain written permission from the child's parent before administering medicine, diapering products, sunscreen lotions and insect repellents."

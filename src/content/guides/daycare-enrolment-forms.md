@@ -14,7 +14,7 @@ product:
 related:
   - daycare-contract-template
   - what-should-be-in-a-daycare-contract
-  - daycare-contract-for-parents
+  - daycare-authorized-pickup-policy
 faq:
   - q: "What is the difference between an enrolment form and a daycare contract?"
     a: "An enrolment form records information about the child and family, such as contacts, health details and authorized pickup people. The contract sets out the terms of care, such as schedule, fees and notice. Many providers collect both."

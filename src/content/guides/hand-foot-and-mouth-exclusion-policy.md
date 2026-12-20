@@ -14,7 +14,7 @@ product:
 related:
   - daycare-fever-policy
   - daycare-pink-eye-policy
-  - daycare-contract-template
+  - daycare-chickenpox-policy
 faq:
   - q: "Does a child with hand, foot and mouth have to stay home from daycare?"
     a: "Not necessarily. The CDC says that because the illness is normally mild, children can keep going to child care as long as they have no fever, feel well enough to take part, and have no uncontrolled drooling with mouth sores. A local health department may require children to stay home to control an outbreak."

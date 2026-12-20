@@ -14,7 +14,7 @@ product:
 related:
   - terminating-daycare-for-behavior
   - late-payment-policy
-  - daycare-contract-template
+  - daycare-notice-from-parent-ending-care
 faq:
   - q: "How much notice should a daycare provider give to end care?"
     a: "Give at least the notice period in your contract, unless the contract allows immediate termination for serious situations such as non-payment or safety concerns. Childcare.gov notes that the termination policy in a contract specifies how much notice is required if the parent or the provider needs to end the agreement."
