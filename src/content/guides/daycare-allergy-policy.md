@@ -10,7 +10,7 @@ product:
   name: "Home Daycare Policy & Parent Scripts Kit"
   url: "https://payhip.com/b/j23qH"
   blurb: "The Home Daycare Policy & Parent Scripts Kit includes an editable parent handbook and contract, plus 42 parent messages, which you can use to share your allergy policy and keep parents informed."
-  cta: "See the daycare kit"
+  cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
   - daycare-medication-policy
   - daycare-enrolment-forms

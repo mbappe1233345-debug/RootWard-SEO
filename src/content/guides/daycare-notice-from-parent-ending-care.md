@@ -10,7 +10,7 @@ product:
   name: "Home Daycare Policy & Parent Scripts Kit"
   url: "https://payhip.com/b/j23qH"
   blurb: "This guide is written for parents. Providers who want clear notice terms from the start can use the Home Daycare Policy & Parent Scripts Kit, which includes an editable contract and parent handbook, plus 42 parent messages."
-  cta: "See the daycare kit"
+  cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
   - daycare-contract-for-parents
   - daycare-termination-letter-from-provider

@@ -10,7 +10,7 @@ product:
   name: "Home Daycare Policy & Parent Scripts Kit"
   url: "https://payhip.com/b/j23qH"
   blurb: "The Home Daycare Policy & Parent Scripts Kit includes an editable daycare contract and parent handbook, plus 42 ready-to-send parent messages for Word or Google Docs."
-  cta: "See the daycare kit"
+  cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
   - late-pickup-fee-policy
   - daycare-termination-letter-from-provider

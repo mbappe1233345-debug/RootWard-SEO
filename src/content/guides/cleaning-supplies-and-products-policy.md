@@ -10,7 +10,7 @@ product:
   name: "Cleaning Business Client Scripts: 46 Texts & Emails"
   url: "https://payhip.com/b/oqQUZ"
   blurb: "Cleaning Business Client Scripts includes 46 texts and emails for quotes, bookings and client communication, which you can adapt when confirming supplies, product preferences and access details."
-  cta: "See the cleaning scripts"
+  cta: "Get 46 texts and emails for client messages"
 related:
   - what-is-included-in-a-house-clean
   - cleaning-damage-breakage-policy

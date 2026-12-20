@@ -10,7 +10,7 @@ product:
   name: "Home Daycare Policy & Parent Scripts Kit"
   url: "https://payhip.com/b/j23qH"
   blurb: "If you would rather edit a finished handbook than write one from scratch, the Home Daycare Policy & Parent Scripts Kit includes an editable parent handbook and contract, plus 42 parent messages, for Word or Google Docs."
-  cta: "See the daycare kit"
+  cta: "Get the daycare contract, handbook and 42 parent messages"
 related:
   - daycare-contract-template
   - what-should-be-in-a-daycare-contract

@@ -10,7 +10,7 @@ product:
   name: "First Customers Starter Kit: 44 Scripts"
   url: "https://payhip.com/b/hVbQ7"
   blurb: "The First Customers Starter Kit includes 44 scripts for finding, following up with and keeping your first customers, which you can adapt for cleaning enquiries, referrals and review requests."
-  cta: "See the First Customers kit"
+  cta: "Get 44 scripts for finding and following up with customers"
 related:
   - get-cleaning-clients-with-no-experience
   - recurring-cleaning-clients

@@ -10,7 +10,7 @@ product:
   name: "Cleaning Business Client Scripts: 46 Texts & Emails"
   url: "https://payhip.com/b/oqQUZ"
   blurb: "Once someone shows interest, the reply matters. Cleaning Business Client Scripts has 46 ready-to-edit texts and emails for quotes, follow-ups, bookings and keeping clients, so you can answer quickly and professionally."
-  cta: "See the cleaning scripts"
+  cta: "Get 46 texts and emails for client messages"
 related:
   - how-to-get-cleaning-clients-fast
   - get-cleaning-clients-with-no-experience
