@@ -9,11 +9,12 @@ const walk = (d) => readdirSync(d).flatMap((f) => {
   return statSync(p).isDirectory() ? walk(p) : [p];
 });
 const files = walk(dist);
-const htmlFiles = files.filter((f) => f.endsWith('.html'));
 const toPath = (f) => {
   const r = '/' + relative(dist, f).split('\\').join('/');
   return r.endsWith('index.html') ? r.slice(0, -'index.html'.length) : r;
 };
+const isVerificationFile = (p) => /^\/google[0-9a-f]+\.html$/i.test(p);
+const htmlFiles = files.filter((f) => f.endsWith('.html') && !isVerificationFile(toPath(f)));
 const errors = [];
 const titles = new Map();
 const descs = new Map();
@@ -63,7 +64,6 @@ if (!/Sitemap: https?:\/\/\S+sitemap-index\.xml/.test(robots)) errors.push('robo
 if (!existsSync(join(dist, 'sitemap-index.xml'))) errors.push('sitemap-index.xml missing');
 
 console.log('HTML pages: ' + htmlFiles.length + '; sitemap URLs: ' + sitemapPaths.size + '; internal links checked: ' + internalLinks);
-console.log('Sitemap paths:\n  ' + [...sitemapPaths].sort().join('\n  '));
 if (errors.length) {
   console.log('ERRORS:\n  ' + errors.join('\n  '));
   process.exit(1);
