@@ -77,8 +77,8 @@ the same problem.
 - [x] In-home daycare contract — /daycare/in-home-daycare-contract/
 - [x] Daycare contract for parents — /daycare/daycare-contract-for-parents/
 - [x] Daycare enrolment forms — /daycare/daycare-enrolment-forms/
-- [ ] Daycare parent handbook
-- [ ] Authorized pickup policy
+- [x] Daycare parent handbook — /daycare/daycare-parent-handbook/
+- [x] Authorized pickup policy — /daycare/daycare-authorized-pickup-policy/
 - [ ] Daycare attendance policy
 - [ ] Changing a daycare contract (amendment)
 - [ ] Daycare trial period
@@ -105,27 +105,27 @@ the same problem.
 
 ### Daycare illness policies (15)
 
-- [ ] Daycare fever policy
-- [ ] Hand, foot and mouth daycare policy
-- [ ] Pink eye daycare policy
-- [ ] Lice daycare policy
+- [x] Daycare fever policy — /daycare/daycare-fever-policy/
+- [x] Hand, foot and mouth daycare policy — /daycare/hand-foot-and-mouth-exclusion-policy/
+- [x] Pink eye daycare policy — /daycare/daycare-pink-eye-policy/
+- [x] Lice daycare policy — /daycare/daycare-head-lice-policy/
 - [ ] Daycare illness exclusion policy
 - [ ] When a child can return after illness
-- [ ] Vomiting and diarrhea daycare policy
-- [ ] Daycare medication policy
-- [ ] Daycare immunization records
-- [ ] Respiratory illness daycare policy
+- [x] Vomiting and diarrhea daycare policy — /daycare/stomach-bug-daycare-exclusion-policy/
+- [x] Daycare medication policy — /daycare/daycare-medication-policy/
+- [x] Daycare immunization records — /daycare/daycare-immunization-records/
+- [x] Respiratory illness daycare policy — /daycare/daycare-respiratory-illness-policy/
 - [ ] Rash daycare policy
-- [ ] Stomach bug daycare policy
-- [ ] Sick child pickup message
+- [x] Stomach bug daycare policy — /daycare/stomach-bug-daycare-exclusion-policy/ (same page as vomiting and diarrhea)
+- [x] Sick child pickup message — /daycare/sick-child-pickup-message/
 - [ ] Illness outbreak notification to parents
-- [ ] Daycare allergy policy
+- [x] Daycare allergy policy — /daycare/daycare-allergy-policy/
 
 ### Daycare fees and payments (12)
 
-- [ ] Late pickup fee policy
-- [ ] Late payment policy
-- [ ] Daycare rate increase letter
+- [x] Late pickup fee policy — /daycare/late-pickup-fee-policy/
+- [x] Late payment policy — /daycare/late-payment-policy/
+- [x] Daycare rate increase letter — /daycare/daycare-rate-increase-letter/
 - [ ] How much to charge for daycare
 - [ ] Daycare deposit policy
 - [ ] Returned payment policy
@@ -138,13 +138,13 @@ the same problem.
 
 ### Ending care and hard conversations (12)
 
-- [ ] Termination letter from provider
-- [ ] Termination for behavior
-- [ ] Biting incident letter
+- [x] Termination letter from provider — /daycare/daycare-termination-letter-from-provider/
+- [x] Termination for behavior — /daycare/terminating-daycare-for-behavior/
+- [x] Biting incident letter — /daycare/biting-incident-letter-to-parents/
 - [ ] Termination for non-payment
-- [ ] Parent ending care notice
+- [x] Parent ending care notice — /daycare/daycare-notice-from-parent-ending-care/
 - [ ] Two weeks' notice letter to daycare
-- [ ] Daycare closing letter to parents
+- [x] Daycare closing letter to parents — /daycare/daycare-closing-letter-to-parents/
 - [ ] Talking to parents about behavior concerns
 - [ ] Incident report for parents
 - [ ] Injury report letter
@@ -153,14 +153,14 @@ the same problem.
 
 ### Daycare parent messages (15)
 
-- [ ] What to text a parent who is always late
-- [ ] Holiday closure notice
-- [ ] First-day welcome message
+- [x] What to text a parent who is always late — /daycare/what-to-text-a-parent-who-is-always-late/
+- [x] Holiday closure notice — /daycare/daycare-holiday-closure-notice/
+- [x] First-day welcome message — /daycare/daycare-welcome-message-for-new-families/
 - [ ] Late payment reminder text
 - [ ] Daily report message
-- [ ] Snow day closure message
+- [x] Snow day closure message — /daycare/daycare-emergency-closure-notice/ (emergency closure notice)
 - [ ] Provider vacation notice
-- [ ] Supply request message
+- [x] Supply request message — /daycare/daycare-supplies-reminder/
 - [ ] Toilet training update
 - [ ] Nap trouble message
 - [ ] Potty accident message
@@ -171,7 +171,7 @@ the same problem.
 
 ### Starting a home daycare (10)
 
-- [ ] How to start a home daycare
+- [x] How to start a home daycare — /daycare/how-to-start-a-home-daycare/
 - [ ] Home daycare setup checklist
 - [ ] Questions parents ask a daycare provider
 - [ ] Home daycare supplies checklist
@@ -184,25 +184,25 @@ the same problem.
 
 ### Cleaning: policies and messages (20)
 
-- [ ] Cleaning cancellation policy
-- [ ] Lockout fee policy
-- [ ] Price increase message
-- [ ] Review request text
+- [x] Cleaning cancellation policy — /cleaning/cleaning-service-cancellation-policy/
+- [x] Lockout fee policy — /cleaning/cleaning-lockout-fee/
+- [x] Price increase message — /cleaning/cleaning-price-increase-message/
+- [x] Review request text — /cleaning/cleaning-review-request-message/
 - [ ] Cleaning service agreement
-- [ ] Rescheduling message
+- [x] Rescheduling message — /cleaning/cleaning-rescheduling-policy/
 - [ ] Running late message
-- [ ] Payment reminder for cleaning clients
-- [ ] Key holding and access policy
-- [ ] Damage or breakage message
+- [x] Payment reminder for cleaning clients — /cleaning/cleaning-payment-terms/ (payment terms)
+- [x] Key holding and access policy — /cleaning/cleaning-keys-and-access-policy/
+- [x] Damage or breakage message — /cleaning/cleaning-damage-breakage-policy/
 - [ ] Client complaint response
-- [ ] Satisfaction guarantee wording
-- [ ] Pet policy for cleaners
-- [ ] Supplies and products policy
+- [x] Satisfaction guarantee wording — /cleaning/cleaning-satisfaction-guarantee-reclean-policy/
+- [x] Pet policy for cleaners — /cleaning/cleaning-pet-policy/
+- [x] Supplies and products policy — /cleaning/cleaning-supplies-and-products-policy/
 - [ ] Holiday schedule message
 - [ ] Tip thank-you message
 - [ ] Ending service with a client
 - [ ] Move-out cleaning checklist for clients
-- [ ] Deep clean vs standard clean explanation
+- [x] Deep clean vs standard clean explanation — /cleaning/what-is-included-in-a-house-clean/
 - [ ] Referral thank-you message
 
 ### First customers, any service business (20)
@@ -228,4 +228,9 @@ the same problem.
 - [ ] Service business elevator pitch
 - [ ] Customer thank-you message
 
-Done: 10 of ~131.
+### Published guides not in the placeholder list
+
+- [x] Daycare strep throat policy — /daycare/daycare-strep-throat-policy/
+- [x] Daycare chickenpox policy — /daycare/daycare-chickenpox-policy/
+
+Done: 50 published guides (33 daycare, 17 cleaning) as of 20 Dec 2026.
