@@ -77,6 +77,19 @@ try {
     );
   }
   writeFileSync(join(outDir, 'vercel-files.json'), JSON.stringify(vercelFiles));
+
+  // Vercel prebuilt deploy settings: always static (no build). Never send null for
+  // buildCommand/installCommand/outputDirectory, or Vercel runs the Astro build and fails.
+  const vercelSettingsPath = join('deploy', 'vercel-project-settings.json');
+  const vercelSettings = JSON.parse(readFileSync(vercelSettingsPath, 'utf8'));
+  const bad = ['buildCommand', 'installCommand', 'outputDirectory'].filter(
+    (k) => typeof vercelSettings[k] !== 'string'
+  );
+  if (bad.length || vercelSettings.framework !== null) {
+    throw new Error(`Invalid Vercel settings in ${vercelSettingsPath}: ${bad.join(", ") || "framework must be null"}`);
+  }
+  writeFileSync(join(outDir, 'vercel-project-settings.json'), JSON.stringify(vercelSettings, null, 2) + '\n');
+  console.log('VERCEL_PROJECT_SETTINGS (use for every Vercel deploy):', JSON.stringify(vercelSettings));
   passed = true;
 } finally {
   const totalMs = Date.now() - t0;

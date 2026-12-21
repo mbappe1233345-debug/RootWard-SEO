@@ -37,6 +37,12 @@ Also update the `Sitemap:` line in `public/robots.txt` to the same domain.
 
 Connect the GitHub repo `mbappe1233345-debug/RootWard-SEO`, branch `main`.
 
+## Deploying the prebuilt site (Cloudflare Pages and Vercel mirror)
+
+See [`deploy/DEPLOY.md`](deploy/DEPLOY.md). Vercel deploys of the prebuilt `dist/` files must use
+the static settings in `deploy/vercel-project-settings.json` (empty build and install commands,
+output directory `.`, no framework). `npm run release:prep` copies them into the deploy bundles.
+
 ## Adding the next batch
 
 1. Create one Markdown file per problem in `src/content/guides/`, named after the URL slug,
