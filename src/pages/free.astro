@@ -1,0 +1,95 @@
+---
+import Base from '../layouts/Base.astro';
+
+const pageUrl = new URL('/free/', Astro.site).href;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Free Rootward Downloads & Starter Guides ($0)',
+    description: 'Download Rootward\'s two $0 Payhip resources — 10 Ways to Get First Customers and the 40-Point Business Growth Audit — plus copy-paste daycare and cleaning starter guides.',
+    url: pageUrl,
+    publisher: { '@type': 'Organization', name: 'Rootward', url: 'https://payhip.com/Rootward' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Free downloads', item: pageUrl },
+    ],
+  },
+];
+---
+<Base
+  title="Free Downloads ($0): Guides & Checklists for Small Service Businesses | Rootward"
+  description="Download Rootward's two $0 Payhip resources — 10 Ways to Get First Customers and the 40-Point Business Growth Audit — plus free copy-paste daycare and cleaning policies."
+  jsonLd={jsonLd}
+  current="free"
+  ogImage="/og-default.png"
+  ogImageAlt="Rootward free downloads and starter guides for home daycares and cleaning businesses"
+>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Free resources ($0)</p>
+      <h1>Start with Rootward's free guides and checklists</h1>
+      <p>Two $0 downloads on Payhip plus 50 free copy-paste policies and client messages for home daycares and cleaning businesses. No hype, no paid plan required.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="topic" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Free downloads on Payhip ($0)</h2>
+      <p class="lead">Pick the resource that fits where your business is today. Both are $0 instant downloads on Payhip.</p>
+      <ul class="cards">
+        <li class="card">
+          <h3>Free Guide: 10 Ways to Get First Customers</h3>
+          <p>Practical, low-cost ways to land your first local clients without paid ads. Best for new cleaning businesses and solo local service owners who need steady enquiries.</p>
+          <p style="margin-top:.6rem"><a class="btn" href="https://payhip.com/b/S98zc" rel="noopener">Download the free guide ($0)</a></p>
+        </li>
+        <li class="card">
+          <h3>Free 40-Point Business Growth Audit</h3>
+          <p>A 40-point general business-growth checklist for tightening up policies, onboarding and steady enquiries. Note: this is a general business checklist, not a daycare policy template — copy-paste daycare clauses are free in the guides below.</p>
+          <p style="margin-top:.6rem"><a class="btn" href="https://payhip.com/b/Ma2qx" rel="noopener">Download the free audit ($0)</a></p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="topic" aria-labelledby="starter-guides-heading">
+      <h2 id="starter-guides-heading">Popular copy-paste starter guides</h2>
+      <p class="lead">Every Rootward guide is free to read and includes a policy clause or client message you can copy and adapt immediately.</p>
+      <ul class="cards">
+        <li class="card">
+          <h3><a href="/daycare/daycare-contract-template/">Daycare contract template</a></h3>
+          <p>Key clauses to put in writing before a family starts, with sample wording you can adapt.</p>
+        </li>
+        <li class="card">
+          <h3><a href="/daycare/daycare-parent-handbook/">Daycare parent handbook</a></h3>
+          <p>What to cover in a home daycare parent handbook so hours, fees and care rules stay clear.</p>
+        </li>
+        <li class="card">
+          <h3><a href="/daycare/daycare-fever-policy/">Daycare fever policy</a></h3>
+          <p>Clear fever exclusion and return-to-care wording grounded in public health guidance.</p>
+        </li>
+        <li class="card">
+          <h3><a href="/cleaning/how-to-get-cleaning-clients/">How to get cleaning clients</a></h3>
+          <p>Practical local outreach steps and copy-paste messages for landing your first residential clients.</p>
+        </li>
+        <li class="card">
+          <h3><a href="/cleaning/cleaning-service-cancellation-policy/">Cleaning service cancellation policy</a></h3>
+          <p>Fair notice windows, late-cancellation wording and a short client message you can send today.</p>
+        </li>
+        <li class="card">
+          <h3><a href="/cleaning/cleaning-lockout-fee/">Cleaning lockout fee policy</a></h3>
+          <p>How to set clear access rules and handle locked-out visits politely without losing the client.</p>
+        </li>
+      </ul>
+    </section>
+
+    <div class="note-box">
+      <h2>Need the full editable kit?</h2>
+      <p>The guides and $0 downloads above are free to use on their own. When you want the full set of editable contracts, policies and client messages in one download, browse the <a href="https://payhip.com/Rootward" rel="noopener">Rootward store on Payhip</a>.</p>
+      <p><a href="/daycare/">All daycare guides</a> · <a href="/cleaning/">All cleaning guides</a> · <a href="/about/">About Rootward</a></p>
+    </div>
+  </div>
+</Base>
